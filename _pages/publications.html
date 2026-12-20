@@ -1,8 +1,15 @@
 ---
-title: "Resources & Publications"
+title: "Publications & Resources"
 permalink: /publications/
 author_profile: true
 ---
+
+{% if site.author.googlescholar %}
+  <div class="wordwrap">For a complete collection of my publications, <a href="{{site.author.googlescholar}}">view my Google Scholar profile here</a>.</div>
+{% endif %}
+
+<div data-research-map></div>
+<script src="https://tyrealq.github.io/research-map/research-map.js"></script>
 
 <h2>Open Resources</h2>
 
@@ -19,11 +26,7 @@ Resources available on: [GitHub](https://github.com/TyrealQ), [Hugging Face](htt
 {% endcapture %}
 {{ open_resources | markdownify }}
 
-<h2>Published Research</h2>
-
-{% if site.author.googlescholar %}
-  <div class="wordwrap">For a complete collection of my publications, <a href="{{site.author.googlescholar}}">view my Google Scholar profile here</a>.</div>
-{% endif %}
+<h2>Selected Papers</h2>
 
 {% include base_path %}
 
@@ -31,7 +34,7 @@ Resources available on: [GitHub](https://github.com/TyrealQ), [Hugging Face](htt
 {% if site.publication_category %}
   {% for category in site.publication_category  %}
     {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
+      {% if post.category != category[0] or post.selected == false %}
         {% continue %}
       {% endif %}
       {% include archive-single.html %}
@@ -42,6 +45,3 @@ Resources available on: [GitHub](https://github.com/TyrealQ), [Hugging Face](htt
     {% include archive-single.html %}
   {% endfor %}
 {% endif %}
-
-
-

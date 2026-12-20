@@ -78,6 +78,10 @@ The homepage plays a short code-rendered greeting video (about 30 s, muted, 16:9
 - `_sass/_greeting.scss`: imported in `assets/css/main.scss` immediately before `_dark.scss`. At 600 px and wider the end card is an overlay inside the box, sized in container query units (`cqw`) from the 1920 px frame with the frame's own margins (5 % top and bottom, 10 % left and right) and the corner Dr. Q mark; below 600 px it renders as a block directly under the video with fixed sizes and wrapping pills, and only the replay control stays in the box corner. `_dark.scss` recolors only the frame border; the video and end card keep their light colors by design.
 - **Update**: re-render in the source project (`npx remotion render` there), then copy the three files into `files/greeting/`. Edit copy, timing, or links in the source project's `story.ts`; the end-card link labels and URLs in `greeting.html` must match its last take.
 
+### Research Map
+
+The interactive map on the Publications & Resources page comes from a separate public repository, [TyrealQ/research-map](https://github.com/TyrealQ/research-map) (local folder `~/Dropbox/1CS/Github/research-map/`), which publishes to `tyrealq.github.io/research-map/`. `_pages/publications.html` holds only the embed: an empty `<div data-research-map></div>` and the script from that address. Papers, themes, links, card summaries, and dark-mode colors are edited there (its `README.md` explains how), and a push there updates the map on this site.
+
 ### Content Generation Pipeline
 
 `markdown_generator/` contains Python scripts and Jupyter notebooks that convert TSV data into Markdown collection files:
@@ -103,7 +107,7 @@ Header links (defined in `_data/navigation.yml`):
 
 Homepage: `_pages/about.md` (permalink: `/`)
 
-The homepage, CV, Resources & Publications, and Outreach & Presentations pages all use the default `single` layout (no `layout:` line), so they share one design and each `##` section heading gets the layout's underline. Sections are separated by that underline alone; do not add `---` dividers between them. `_sass/_archive.scss` removes the right-side padding of `.list__item` inside `.page__content`, so the publication and talk listings use the full column. Published Research lists journal articles and then conference papers (the order of `publication_category` in `_config.yml`) with no category headings. The talks page has two `##` sections written into the page, Public Outreach and then Academic Presentations, each listing the talks with that `category` newest first.
+The homepage, CV, Publications & Resources, and Outreach & Presentations pages all use the default `single` layout (no `layout:` line), so they share one design and each `##` section heading gets the layout's underline. Sections are separated by that underline alone; do not add `---` dividers between them. `_sass/_archive.scss` removes the right-side padding of `.list__item` inside `.page__content`, so the publication and talk listings use the full column. Selected Papers lists journal articles and then conference proceedings papers (the order of `publication_category` in `_config.yml`) with no category headings; a publication with `selected: false` in its front matter (the two presentation-only entries, `B50.md` and `Smithsonian.md`) keeps its own page and stays off this list. The talks page has two `##` sections written into the page, Public Outreach and then Academic Presentations, each listing the talks with that `category` newest first.
 
 ## Content Inventory
 
@@ -205,7 +209,7 @@ AI-generated art and creative projects. The gallery (`_pages/portfolio.html`) li
 |---|---|---|
 | `about.md` | `/` | Homepage — bio, greeting animation (`{% include greeting.html %}` under the welcome paragraph), "Join Our Team" PhD recruiting section (lab members, a paragraph on assistantship funding, teaching, resources, and publication expectations, and five questions for prospective students), visitor map under its own "Visitors Around the World" header (MapMyVisitors script at the end of the page) |
 | `cv.md` | `/cv/` | Academic CV — appointments, education, work in progress, skills |
-| `publications.html` | `/publications/` | "Resources & Publications" page (menu label: Research Highlights): an "Open Resources" section (five research areas, each technique or task linked inline to a research resource: a GitHub repo, a Hugging Face dataset, a paper, or a q-skills subskill; teaching materials are linked only where the text is about teaching; written in markdown inside a Liquid `capture` passed through `markdownify`), then "Published Research" (Google Scholar link and the listing) |
+| `publications.html` | `/publications/` | "Publications & Resources" page (menu label: Research Highlights): the Google Scholar link and the research map (see Research Map above) directly under the page title, then an "Open Resources" section (five research areas, each technique or task linked inline to a research resource: a GitHub repo, a Hugging Face dataset, a paper, or a q-skills subskill; teaching materials are linked only where the text is about teaching; written in markdown inside a Liquid `capture` passed through `markdownify`), then "Selected Papers" (the listing) |
 | `talks.html` | `/talks/` | "Outreach & Presentations" page (menu label: Featured Talks): "Public Outreach" and "Academic Presentations" sections |
 | `portfolio.html` | `/portfolio/` | Portfolio gallery |
 | `teaching.html` | `/teaching/` | Teaching listing |
@@ -287,6 +291,7 @@ All images live in `images/`. Grouped by purpose:
 1. Create `_publications/<slug>.md` with YAML front matter: `title`, `collection: publications`, `category` (manuscripts/conferences/books), `permalink`, `excerpt`, `date`, `venue`, optionally `paperurl`
 2. Add an infographic image to `images/` if needed, reference with `<img src='/images/...'>`
 3. Or: add a row to `markdown_generator/publications.tsv` and run `publications.py`
+4. For a journal article or proceedings paper, also add it to the research map (see Research Map above); for a presentation without a published paper, add `selected: false` to keep it off Selected Papers
 
 **Add a new talk (podcast, teaching demo, or interactive demo):**
 1. Create `_talks/<Podcast_or_Teaching>_<slug>.md` with front matter: `title`, `collection: talks`, `category` (`outreach` or `presentations`; a talk without it does not appear on the talks page), `excerpt`, `type: "Talk"`, `permalink`, `date`
