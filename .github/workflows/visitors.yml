@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: visitors
@@ -33,6 +34,7 @@ jobs:
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
 
       - name: Commit if the counts changed
+        id: commit
         run: |
           git diff --quiet -- _data/visitors.json && exit 0
           git config user.name "github-actions[bot]"
@@ -40,3 +42,10 @@ jobs:
           git add _data/visitors.json
           git commit -m "chore: update visitor map data"
           git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Rebuild the site
+        if: steps.commit.outputs.pushed == 'true'
+        run: gh api --method POST "repos/${{ github.repository }}/pages/builds"
+        env:
+          GH_TOKEN: ${{ github.token }}
