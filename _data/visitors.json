@@ -1,0 +1,360 @@
+{
+ "countries": [
+  {
+   "code": "US",
+   "name": "United States",
+   "visits": 103,
+   "bar": 100.0,
+   "display": "103",
+   "level": 5
+  },
+  {
+   "code": "CN",
+   "name": "China",
+   "visits": 7,
+   "bar": 6.8,
+   "display": "7",
+   "level": 3
+  },
+  {
+   "code": "AU",
+   "name": "Australia",
+   "visits": 4,
+   "bar": 3.9,
+   "display": "4",
+   "level": 2
+  },
+  {
+   "code": "JP",
+   "name": "Japan",
+   "visits": 4,
+   "bar": 3.9,
+   "display": "4",
+   "level": 2
+  },
+  {
+   "code": "KR",
+   "name": "South Korea",
+   "visits": 4,
+   "bar": 3.9,
+   "display": "4",
+   "level": 2
+  },
+  {
+   "code": "GB",
+   "name": "United Kingdom",
+   "visits": 3,
+   "bar": 2.9,
+   "display": "3",
+   "level": 2
+  },
+  {
+   "code": "IN",
+   "name": "India",
+   "visits": 3,
+   "bar": 2.9,
+   "display": "3",
+   "level": 2
+  },
+  {
+   "code": "BR",
+   "name": "Brazil",
+   "visits": 2,
+   "bar": 1.9,
+   "display": "2",
+   "level": 1
+  },
+  {
+   "code": "SG",
+   "name": "Singapore",
+   "visits": 2,
+   "x": 793.9,
+   "y": 240.8,
+   "bar": 1.9,
+   "display": "2",
+   "level": 1
+  },
+  {
+   "code": "TW",
+   "name": "Taiwan",
+   "visits": 2,
+   "bar": 1.9,
+   "display": "2",
+   "level": 1
+  },
+  {
+   "code": "CA",
+   "name": "Canada",
+   "visits": 1,
+   "bar": 1.0,
+   "display": "1",
+   "level": 1
+  },
+  {
+   "code": "DE",
+   "name": "Germany",
+   "visits": 1,
+   "bar": 1.0,
+   "display": "1",
+   "level": 1
+  },
+  {
+   "code": "EC",
+   "name": "Ecuador",
+   "visits": 1,
+   "bar": 1.0,
+   "display": "1",
+   "level": 1
+  },
+  {
+   "code": "FR",
+   "name": "France",
+   "visits": 1,
+   "bar": 1.0,
+   "display": "1",
+   "level": 1
+  },
+  {
+   "code": "HK",
+   "name": "Hong Kong",
+   "visits": 1,
+   "x": 811.6,
+   "y": 161.8,
+   "bar": 1.0,
+   "display": "1",
+   "level": 1
+  },
+  {
+   "code": "NZ",
+   "name": "New Zealand",
+   "visits": 1,
+   "bar": 1.0,
+   "display": "1",
+   "level": 1
+  }
+ ],
+ "cities": [
+  {
+   "name": "Indianapolis",
+   "country": "US",
+   "visits": 19,
+   "x": 283.5,
+   "y": 100.7,
+   "bar": 100.0,
+   "display": "19",
+   "r": 9.0
+  },
+  {
+   "name": "Bloomington",
+   "country": "US",
+   "visits": 18,
+   "x": 281.8,
+   "y": 102.7,
+   "bar": 94.7,
+   "display": "18",
+   "r": 8.8
+  },
+  {
+   "name": "Baltimore",
+   "country": "US",
+   "visits": 7,
+   "x": 306.9,
+   "y": 102.2,
+   "bar": 36.8,
+   "display": "7",
+   "r": 6.2
+  },
+  {
+   "name": "Ashburn",
+   "country": "US",
+   "visits": 3,
+   "bar": 15.8,
+   "display": "3",
+   "r": 4.8
+  },
+  {
+   "name": "San Jose",
+   "country": "US",
+   "visits": 3,
+   "x": 189.3,
+   "y": 108.9,
+   "bar": 15.8,
+   "display": "3",
+   "r": 4.8
+  },
+  {
+   "name": "Shanghai",
+   "country": "CN",
+   "visits": 3,
+   "x": 819.7,
+   "y": 129.8,
+   "bar": 15.8,
+   "display": "3",
+   "r": 4.8
+  },
+  {
+   "name": "Dallas",
+   "country": "US",
+   "visits": 2,
+   "x": 247.0,
+   "y": 124.2,
+   "bar": 10.5,
+   "display": "2",
+   "r": 4.3
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Home",
+   "views": 338,
+   "children": [],
+   "display": "338"
+  },
+  {
+   "path": "/cv/",
+   "title": "Curriculum Vitae",
+   "views": 57,
+   "children": [],
+   "display": "57"
+  },
+  {
+   "path": "/publications/",
+   "title": "Research Highlights",
+   "views": 51,
+   "children": [
+    {
+     "path": "/publication/ESMQ_esports",
+     "title": "It is in the game: Dimensions of esports online spectator motivation and development of a scale",
+     "views": 11,
+     "display": "11"
+    },
+    {
+     "path": "/publication/JSM_TS",
+     "title": "Romantic relationships, athlete branding, and social media dynamics: Examining the NFL’s Instagram posts and fan responses to Taylor Swift content",
+     "views": 11,
+     "display": "11"
+    },
+    {
+     "path": "/publication/CS_Olympics",
+     "title": "Tweets, triumphs, and tensions: A machine learning approach to decoding multi-tier thematic framing of the 2022 Beijing Winter Olympics on social media",
+     "views": 6,
+     "display": "6"
+    },
+    {
+     "path": "/publication/HICSS58",
+     "title": "Esports’ debut as a medal event at the 2023 Asian Games: Exploring public perceptions with BERTopic and GPT-4 topic fine-tuning",
+     "views": 6,
+     "display": "6"
+    },
+    {
+     "path": "/publication/Smithsonian",
+     "title": "Technology, authenticity, and fans’ sentiment: A case study of the automated ball-strike system",
+     "views": 6,
+     "display": "6"
+    },
+    {
+     "path": "/publication/JRCS_Trump",
+     "title": "Sports, politics, and social media: A human-AI collaborative analysis of consumer reactions to Trump’s Break 50 appearance",
+     "views": 3,
+     "display": "3"
+    },
+    {
+     "path": "/publication/SMR_costream",
+     "title": "Watching sports on Twitch? A study of factors influencing continuance intentions to watch Thursday Night Football co-streaming",
+     "views": 3,
+     "display": "3"
+    },
+    {
+     "path": "/publication/SMR_experience",
+     "title": "Experience is all you need: A large language model application of fine-tuned GPT-3.5 and RoBERTa for aspect-based sentiment analysis of college football stadium reviews",
+     "views": 3,
+     "display": "3"
+    }
+   ],
+   "display": "51"
+  },
+  {
+   "path": "/talks/",
+   "title": "Featured Talks",
+   "views": 51,
+   "children": [
+    {
+     "path": "/talks/MMAB_SMA",
+     "title": "SMA Presentation: A Multi-Lens Computational Account of NBA Athlete Branding on Instagram",
+     "views": 104,
+     "display": "104"
+    },
+    {
+     "path": "/talks/Interactive_SMQ_Timeline",
+     "title": "Interactive Visualization: The Intellectual Lineage Within Sport Marketing Quarterly, 1999 to 2026",
+     "views": 9,
+     "display": "9"
+    },
+    {
+     "path": "/talks/Interactive_SMQ_Cited_Works",
+     "title": "Interactive Visualization: The Intellectual Sources Beyond Sport Marketing Quarterly, 1999 to 2026",
+     "views": 7,
+     "display": "7"
+    },
+    {
+     "path": "/talks/JerseyHoodie",
+     "title": "The Jersey and the Hoodie: How NBA and WNBA Athletes Build Their Brands on Instagram",
+     "views": 7,
+     "display": "7"
+    },
+    {
+     "path": "/talks/Teaching_NLP",
+     "title": "QLearning: Step-by-Step NLP 101 Guide for Beginners",
+     "views": 3,
+     "display": "3"
+    },
+    {
+     "path": "/talks/MMAB_AMA",
+     "title": "AMA Presentation: Athlete Branding Through Adaptive Multimodal Strategies in Women’s Sports",
+     "views": 2,
+     "display": "2"
+    },
+    {
+     "path": "/talks/Podcast_HICSS58",
+     "title": "Esports Debuts as Medal Sport at 2023 Asian Games: Public Perception on X",
+     "views": 2,
+     "display": "2"
+    },
+    {
+     "path": "/talks/Podcast_TS_NFL",
+     "title": "When Love Story Meets Cruel Summer: Did the NFL Score with Taylor Swift and Travis Kelce’s Romance on Instagram?",
+     "views": 2,
+     "display": "2"
+    }
+   ],
+   "display": "51"
+  },
+  {
+   "path": "/portfolio/",
+   "title": "Fun Stuff",
+   "views": 29,
+   "children": [
+    {
+     "path": "/portfolio/Journey",
+     "title": "From Sanming to Bloomington: A Career Journey",
+     "views": 8,
+     "display": "8"
+    },
+    {
+     "path": "/portfolio/Logo_Q",
+     "title": "Brand Logos for Yizhou (Tyreal) Qian 钱亦舟",
+     "views": 3,
+     "display": "3"
+    },
+    {
+     "path": "/portfolio/Landmark_Weather",
+     "title": "3D City Landmark Weather Visualization",
+     "views": 1,
+     "display": "1"
+    }
+   ],
+   "display": "29"
+  }
+ ]
+}

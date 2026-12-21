@@ -1,0 +1,67 @@
+{% assign world = site.data.world_map %}
+{% assign data = site.data.visitors %}
+{% if data and data.countries.size > 0 %}
+<div class="visitors">
+  <svg class="visitors__map" viewBox="0 0 {{ world.width }} {{ world.height }}" role="img" aria-label="World map of visits by country and city">
+    {% for shape in world.countries %}{% assign place = data.countries | where: "code", shape.code | first %}<path d="{{ shape.d }}"{% if place %} class="visitors__tone--{{ place.level }}" data-key="{{ place.code }}"><title>{{ place.name }}: {{ place.display }}</title></path>{% else %}></path>{% endif %}{% endfor %}
+    {% for place in data.countries %}{% if place.x %}<circle class="visitors__tone--{{ place.level }} visitors__small" cx="{{ place.x }}" cy="{{ place.y }}" r="4" data-key="{{ place.code }}"><title>{{ place.name }}: {{ place.display }}</title></circle>{% endif %}{% endfor %}
+    {% for city in data.cities %}{% if city.x %}<circle class="visitors__dot" cx="{{ city.x }}" cy="{{ city.y }}" r="{{ city.r }}" data-key="city-{{ forloop.index }}"><title>{{ city.name }}, {{ city.country }}: {{ city.display }}</title></circle>{% endif %}{% endfor %}
+  </svg>
+  <div class="visitors__lists">
+    <section class="visitors__list">
+      <h3 class="visitors__head">Countries</h3>
+      <ol>
+        {% for place in data.countries limit: 8 %}
+        <li class="visitors__row" data-key="{{ place.code }}">
+          <span class="visitors__name">{{ place.name }}</span>
+          <span class="visitors__count">{{ place.display }}</span>
+          <span class="visitors__bar visitors__tone--{{ place.level }}" style="width: {{ place.bar }}%"></span>
+        </li>
+        {% endfor %}
+      </ol>
+    </section>
+    <section class="visitors__list">
+      <h3 class="visitors__head">Cities</h3>
+      <ol>
+        {% for city in data.cities limit: 8 %}
+        <li class="visitors__row" data-key="city-{{ forloop.index }}">
+          <span class="visitors__name">{{ city.name }} <span class="visitors__code">{{ city.country }}</span></span>
+          <span class="visitors__count">{{ city.display }}</span>
+          <span class="visitors__bar visitors__bar--city" style="width: {{ city.bar }}%"></span>
+        </li>
+        {% endfor %}
+      </ol>
+    </section>
+  </div>
+  <section class="visitors__pages">
+    <h3 class="visitors__head">Pages</h3>
+    <ol class="visitors__tree">
+      {% for section in data.pages %}
+      <li class="visitors__branch">
+        <div class="visitors__row visitors__row--main">
+          <a class="visitors__name" href="{{ section.path }}">{{ section.title }}</a>
+          <span class="visitors__count">{{ section.display }}</span>
+        </div>
+        {% if section.children.size > 0 %}
+        {% assign shown = 0 %}
+        <ol class="visitors__leaves">
+          {% for child in section.children %}
+          {% if shown < 4 %}
+          {% assign doc = site.documents | where: "url", child.path | first %}
+          {% if doc %}
+          {% assign shown = shown | plus: 1 %}
+          <li class="visitors__row visitors__row--sub">
+            <a class="visitors__name" href="{{ doc.url }}" title="{{ doc.title | escape }}">{{ doc.title }}</a>
+            <span class="visitors__count">{{ child.display }}</span>
+          </li>
+          {% endif %}
+          {% endif %}
+          {% endfor %}
+        </ol>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+</div>
+{% endif %}

@@ -28,6 +28,4 @@ These questions have no definitive answers, and my own views on them continue to
 
 ## Visitors Around the World
 
-Here is a glimpse of where visitors are connecting from around the world.
-
-<script type='text/javascript' id='mapmyvisitors' src='https://mapmyvisitors.com/map.js?cl=c3fbb1&w=a&t=tt&d=6NSMM9lrJc5M_xL0jlSDtBsuZtRRx7kvsq_3gSIA-oo&cmo=000000&cmn=ff5353&co=0080ff&ct=ffffff'></script>
+{% include visitors.html %}

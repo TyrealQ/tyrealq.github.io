@@ -1,0 +1,42 @@
+name: Update visitor map
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visitors
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install google-analytics-data
+
+      - uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.GA4_CREDENTIALS }}
+
+      - run: python .github/scripts/visitors.py
+        env:
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+
+      - name: Commit if the counts changed
+        run: |
+          git diff --quiet -- _data/visitors.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/visitors.json
+          git commit -m "chore: update visitor map data"
+          git push

@@ -256,4 +256,18 @@ $dark-code-bg    : #2a2a2c;
   .greeting__end {
     border-color: $dark-border;
   }
+
+  .visitors {
+    --visitors-land: #2b2b2d;
+    --visitors-edge: #{$dark-bg};
+    --visitors-name: #{$dark-text};
+    --visitors-count: #{$dark-text-muted};
+    --visitors-dot: #e76624;
+    --visitors-guide: #3a3a3d;
+    --visitors-tone-1: #173a63;
+    --visitors-tone-2: #1d5596;
+    --visitors-tone-3: #2370cd;
+    --visitors-tone-4: #519ced;
+    --visitors-tone-5: #9dc8f7;
+  }
 }

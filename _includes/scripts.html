@@ -70,4 +70,28 @@
   })();
 </script>
 
+<script>
+  (function () {
+    var root = document.querySelector('.visitors');
+    if (!root) return;
+    var map = root.querySelector('.visitors__map');
+    var rows = root.querySelectorAll('.visitors__row[data-key]');
+    function clear() {
+      root.classList.remove('visitors--focus');
+      var lit = map.querySelectorAll('.is-focus');
+      for (var i = 0; i < lit.length; i++) lit[i].classList.remove('is-focus');
+    }
+    for (var i = 0; i < rows.length; i++) {
+      rows[i].addEventListener('mouseenter', function () {
+        clear();
+        var marks = map.querySelectorAll('[data-key="' + this.getAttribute('data-key') + '"]');
+        if (!marks.length) return;
+        for (var j = 0; j < marks.length; j++) marks[j].classList.add('is-focus');
+        root.classList.add('visitors--focus');
+      });
+      rows[i].addEventListener('mouseleave', clear);
+    }
+  })();
+</script>
+
 {% include analytics.html %}
