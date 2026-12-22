@@ -2,14 +2,14 @@
 {% assign data = site.data.visitors %}
 {% if data and data.countries.size > 0 %}
 <div class="visitors">
-  <svg class="visitors__map" viewBox="0 0 {{ world.width }} {{ world.height }}" role="img" aria-label="World map of visits by country and city">
+  <svg class="visitors__map" viewBox="0 0 {{ world.width }} {{ world.height }}" role="img" aria-label="World map of visits by country, region, and city">
     {% for shape in world.countries %}{% assign place = data.countries | where: "code", shape.code | first %}<path d="{{ shape.d }}"{% if place %} class="visitors__tone--{{ place.level }}" data-key="{{ place.code }}"><title>{{ place.name }}: {{ place.display }}</title></path>{% else %}></path>{% endif %}{% endfor %}
     {% for place in data.countries %}{% if place.x %}<circle class="visitors__tone--{{ place.level }} visitors__small" cx="{{ place.x }}" cy="{{ place.y }}" r="4" data-key="{{ place.code }}"><title>{{ place.name }}: {{ place.display }}</title></circle>{% endif %}{% endfor %}
     {% for city in data.cities %}{% if city.x %}<circle class="visitors__dot" cx="{{ city.x }}" cy="{{ city.y }}" r="{{ city.r }}" data-key="city-{{ forloop.index }}"><title>{{ city.name }}, {{ city.country }}: {{ city.display }}</title></circle>{% endif %}{% endfor %}
   </svg>
   <div class="visitors__lists">
     <section class="visitors__list">
-      <h3 class="visitors__head">Countries</h3>
+      <h3 class="visitors__head">Countries and Regions</h3>
       <ol>
         {% for place in data.countries limit: 8 %}
         <li class="visitors__row" data-key="{{ place.code }}">
