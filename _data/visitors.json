@@ -3,16 +3,16 @@
   {
    "code": "US",
    "name": "United States",
-   "visits": 105,
+   "visits": 108,
    "bar": 100.0,
-   "display": "105",
+   "display": "108",
    "level": 5
   },
   {
    "code": "CN",
    "name": "China",
    "visits": 7,
-   "bar": 6.7,
+   "bar": 6.5,
    "display": "7",
    "level": 3
   },
@@ -20,7 +20,7 @@
    "code": "AU",
    "name": "Australia",
    "visits": 4,
-   "bar": 3.8,
+   "bar": 3.7,
    "display": "4",
    "level": 2
   },
@@ -28,7 +28,7 @@
    "code": "JP",
    "name": "Japan",
    "visits": 4,
-   "bar": 3.8,
+   "bar": 3.7,
    "display": "4",
    "level": 2
   },
@@ -36,7 +36,7 @@
    "code": "KR",
    "name": "South Korea",
    "visits": 4,
-   "bar": 3.8,
+   "bar": 3.7,
    "display": "4",
    "level": 2
   },
@@ -44,7 +44,7 @@
    "code": "GB",
    "name": "United Kingdom",
    "visits": 3,
-   "bar": 2.9,
+   "bar": 2.8,
    "display": "3",
    "level": 2
   },
@@ -52,7 +52,7 @@
    "code": "IN",
    "name": "India",
    "visits": 3,
-   "bar": 2.9,
+   "bar": 2.8,
    "display": "3",
    "level": 2
   },
@@ -86,7 +86,7 @@
    "code": "CA",
    "name": "Canada",
    "visits": 1,
-   "bar": 1.0,
+   "bar": 0.9,
    "display": "1",
    "level": 1
   },
@@ -94,7 +94,7 @@
    "code": "DE",
    "name": "Germany",
    "visits": 1,
-   "bar": 1.0,
+   "bar": 0.9,
    "display": "1",
    "level": 1
   },
@@ -102,7 +102,7 @@
    "code": "EC",
    "name": "Ecuador",
    "visits": 1,
-   "bar": 1.0,
+   "bar": 0.9,
    "display": "1",
    "level": 1
   },
@@ -110,7 +110,7 @@
    "code": "FR",
    "name": "France",
    "visits": 1,
-   "bar": 1.0,
+   "bar": 0.9,
    "display": "1",
    "level": 1
   },
@@ -120,7 +120,7 @@
    "visits": 1,
    "x": 811.6,
    "y": 161.8,
-   "bar": 1.0,
+   "bar": 0.9,
    "display": "1",
    "level": 1
   },
@@ -128,7 +128,7 @@
    "code": "NZ",
    "name": "New Zealand",
    "visits": 1,
-   "bar": 1.0,
+   "bar": 0.9,
    "display": "1",
    "level": 1
   }
@@ -207,31 +207,31 @@
   {
    "path": "/",
    "title": "Home",
-   "views": 350,
+   "views": 357,
    "children": [],
-   "display": "350"
+   "display": "357"
   },
   {
    "path": "/cv/",
    "title": "Curriculum Vitae",
-   "views": 63,
+   "views": 65,
    "children": [],
-   "display": "63"
+   "display": "65"
   },
   {
    "path": "/publications/",
    "title": "Research Highlights",
-   "views": 55,
+   "views": 57,
    "children": [
-    {
-     "path": "/publication/ESMQ_esports",
-     "title": "It is in the game: Dimensions of esports online spectator motivation and development of a scale",
-     "views": 11,
-     "display": "11"
-    },
     {
      "path": "/publication/JSM_TS",
      "title": "Romantic relationships, athlete branding, and social media dynamics: Examining the NFL’s Instagram posts and fan responses to Taylor Swift content",
+     "views": 12,
+     "display": "12"
+    },
+    {
+     "path": "/publication/ESMQ_esports",
+     "title": "It is in the game: Dimensions of esports online spectator motivation and development of a scale",
      "views": 11,
      "display": "11"
     },
@@ -272,7 +272,7 @@
      "display": "3"
     }
    ],
-   "display": "55"
+   "display": "57"
   },
   {
    "path": "/talks/",
@@ -333,13 +333,13 @@
   {
    "path": "/portfolio/",
    "title": "Fun Stuff",
-   "views": 29,
+   "views": 30,
    "children": [
     {
      "path": "/portfolio/Journey",
      "title": "From Sanming to Bloomington: A Career Journey",
-     "views": 8,
-     "display": "8"
+     "views": 9,
+     "display": "9"
     },
     {
      "path": "/portfolio/Logo_Q",
@@ -354,7 +354,7 @@
      "display": "1"
     }
    ],
-   "display": "29"
+   "display": "30"
   }
  ]
 }
