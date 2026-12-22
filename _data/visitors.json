@@ -3,16 +3,16 @@
   {
    "code": "US",
    "name": "United States",
-   "visits": 103,
+   "visits": 105,
    "bar": 100.0,
-   "display": "103",
+   "display": "105",
    "level": 5
   },
   {
    "code": "CN",
    "name": "China",
    "visits": 7,
-   "bar": 6.8,
+   "bar": 6.7,
    "display": "7",
    "level": 3
   },
@@ -20,7 +20,7 @@
    "code": "AU",
    "name": "Australia",
    "visits": 4,
-   "bar": 3.9,
+   "bar": 3.8,
    "display": "4",
    "level": 2
   },
@@ -28,7 +28,7 @@
    "code": "JP",
    "name": "Japan",
    "visits": 4,
-   "bar": 3.9,
+   "bar": 3.8,
    "display": "4",
    "level": 2
   },
@@ -36,7 +36,7 @@
    "code": "KR",
    "name": "South Korea",
    "visits": 4,
-   "bar": 3.9,
+   "bar": 3.8,
    "display": "4",
    "level": 2
   },
@@ -207,21 +207,21 @@
   {
    "path": "/",
    "title": "Home",
-   "views": 338,
+   "views": 350,
    "children": [],
-   "display": "338"
+   "display": "350"
   },
   {
    "path": "/cv/",
    "title": "Curriculum Vitae",
-   "views": 57,
+   "views": 63,
    "children": [],
-   "display": "57"
+   "display": "63"
   },
   {
    "path": "/publications/",
    "title": "Research Highlights",
-   "views": 51,
+   "views": 55,
    "children": [
     {
      "path": "/publication/ESMQ_esports",
@@ -236,6 +236,12 @@
      "display": "11"
     },
     {
+     "path": "/publication/Smithsonian",
+     "title": "Technology, authenticity, and fans’ sentiment: A case study of the automated ball-strike system",
+     "views": 7,
+     "display": "7"
+    },
+    {
      "path": "/publication/CS_Olympics",
      "title": "Tweets, triumphs, and tensions: A machine learning approach to decoding multi-tier thematic framing of the 2022 Beijing Winter Olympics on social media",
      "views": 6,
@@ -244,12 +250,6 @@
     {
      "path": "/publication/HICSS58",
      "title": "Esports’ debut as a medal event at the 2023 Asian Games: Exploring public perceptions with BERTopic and GPT-4 topic fine-tuning",
-     "views": 6,
-     "display": "6"
-    },
-    {
-     "path": "/publication/Smithsonian",
-     "title": "Technology, authenticity, and fans’ sentiment: A case study of the automated ball-strike system",
      "views": 6,
      "display": "6"
     },
@@ -272,18 +272,18 @@
      "display": "3"
     }
    ],
-   "display": "51"
+   "display": "55"
   },
   {
    "path": "/talks/",
    "title": "Featured Talks",
-   "views": 51,
+   "views": 53,
    "children": [
     {
      "path": "/talks/MMAB_SMA",
      "title": "SMA Presentation: A Multi-Lens Computational Account of NBA Athlete Branding on Instagram",
-     "views": 104,
-     "display": "104"
+     "views": 105,
+     "display": "105"
     },
     {
      "path": "/talks/Interactive_SMQ_Timeline",
@@ -292,14 +292,14 @@
      "display": "9"
     },
     {
-     "path": "/talks/Interactive_SMQ_Cited_Works",
-     "title": "Interactive Visualization: The Intellectual Sources Beyond Sport Marketing Quarterly, 1999 to 2026",
-     "views": 7,
-     "display": "7"
-    },
-    {
      "path": "/talks/JerseyHoodie",
      "title": "The Jersey and the Hoodie: How NBA and WNBA Athletes Build Their Brands on Instagram",
+     "views": 8,
+     "display": "8"
+    },
+    {
+     "path": "/talks/Interactive_SMQ_Cited_Works",
+     "title": "Interactive Visualization: The Intellectual Sources Beyond Sport Marketing Quarterly, 1999 to 2026",
      "views": 7,
      "display": "7"
     },
@@ -328,7 +328,7 @@
      "display": "2"
     }
    ],
-   "display": "51"
+   "display": "53"
   },
   {
    "path": "/portfolio/",
