@@ -120,12 +120,28 @@
   }
 
   .visitors__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.75em;
     margin: 0 0 0.7em;
     padding: 0;
     border: 0;
     color: var(--visitors-name);
     font-size: 0.85em;
     font-weight: 600;
+  }
+
+  .visitors__pages .visitors__head {
+    @media (min-width: 600px) {
+      width: calc(50% - 1.25em / 0.85);
+    }
+  }
+
+  &__unit {
+    color: var(--visitors-count);
+    font-size: 0.9em;
+    font-weight: 400;
   }
 
   .visitors__row {

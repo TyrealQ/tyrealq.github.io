@@ -9,7 +9,7 @@
   </svg>
   <div class="visitors__lists">
     <section class="visitors__list">
-      <h3 class="visitors__head">Countries and Regions</h3>
+      <h3 class="visitors__head">Countries and Regions <span class="visitors__unit">visits</span></h3>
       <ol>
         {% for place in data.countries limit: 8 %}
         <li class="visitors__row" data-key="{{ place.code }}">
@@ -21,7 +21,7 @@
       </ol>
     </section>
     <section class="visitors__list">
-      <h3 class="visitors__head">Cities</h3>
+      <h3 class="visitors__head">Cities <span class="visitors__unit">visits</span></h3>
       <ol>
         {% for city in data.cities limit: 8 %}
         <li class="visitors__row" data-key="city-{{ forloop.index }}">
@@ -34,7 +34,7 @@
     </section>
   </div>
   <section class="visitors__pages">
-    <h3 class="visitors__head">Pages</h3>
+    <h3 class="visitors__head">Pages <span class="visitors__unit">views</span></h3>
     <ol class="visitors__tree">
       {% for section in data.pages %}
       <li class="visitors__branch">
