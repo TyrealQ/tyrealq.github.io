@@ -3,16 +3,16 @@
   {
    "code": "US",
    "name": "United States",
-   "visits": 109,
+   "visits": 111,
    "bar": 100.0,
-   "display": "109",
+   "display": "111",
    "level": 5
   },
   {
    "code": "CN",
    "name": "China",
    "visits": 7,
-   "bar": 6.4,
+   "bar": 6.3,
    "display": "7",
    "level": 3
   },
@@ -20,7 +20,7 @@
    "code": "AU",
    "name": "Australia",
    "visits": 4,
-   "bar": 3.7,
+   "bar": 3.6,
    "display": "4",
    "level": 2
   },
@@ -28,7 +28,7 @@
    "code": "JP",
    "name": "Japan",
    "visits": 4,
-   "bar": 3.7,
+   "bar": 3.6,
    "display": "4",
    "level": 2
   },
@@ -36,7 +36,7 @@
    "code": "KR",
    "name": "South Korea",
    "visits": 4,
-   "bar": 3.7,
+   "bar": 3.6,
    "display": "4",
    "level": 2
   },
@@ -44,7 +44,7 @@
    "code": "GB",
    "name": "United Kingdom",
    "visits": 3,
-   "bar": 2.8,
+   "bar": 2.7,
    "display": "3",
    "level": 2
   },
@@ -52,7 +52,7 @@
    "code": "IN",
    "name": "India",
    "visits": 3,
-   "bar": 2.8,
+   "bar": 2.7,
    "display": "3",
    "level": 2
   },
@@ -207,9 +207,9 @@
   {
    "path": "/",
    "title": "Home",
-   "views": 364,
+   "views": 374,
    "children": [],
-   "display": "364"
+   "display": "374"
   },
   {
    "path": "/cv/",
@@ -221,7 +221,7 @@
   {
    "path": "/publications/",
    "title": "Research Highlights",
-   "views": 58,
+   "views": 59,
    "children": [
     {
      "path": "/publication/JSM_TS",
@@ -272,7 +272,7 @@
      "display": "3"
     }
    ],
-   "display": "58"
+   "display": "59"
   },
   {
    "path": "/talks/",
