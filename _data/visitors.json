@@ -17,6 +17,14 @@
    "level": 3
   },
   {
+   "code": "KR",
+   "name": "South Korea",
+   "visits": 5,
+   "bar": 4.5,
+   "display": "5",
+   "level": 2
+  },
+  {
    "code": "AU",
    "name": "Australia",
    "visits": 4,
@@ -27,14 +35,6 @@
   {
    "code": "JP",
    "name": "Japan",
-   "visits": 4,
-   "bar": 3.6,
-   "display": "4",
-   "level": 2
-  },
-  {
-   "code": "KR",
-   "name": "South Korea",
    "visits": 4,
    "bar": 3.6,
    "display": "4",
@@ -207,16 +207,16 @@
   {
    "path": "/",
    "title": "Home",
-   "views": 374,
+   "views": 377,
    "children": [],
-   "display": "374"
+   "display": "377"
   },
   {
    "path": "/cv/",
    "title": "Curriculum Vitae",
-   "views": 66,
+   "views": 67,
    "children": [],
-   "display": "66"
+   "display": "67"
   },
   {
    "path": "/publications/",
@@ -254,14 +254,14 @@
      "display": "6"
     },
     {
-     "path": "/publication/JRCS_Trump",
-     "title": "Sports, politics, and social media: A human-AI collaborative analysis of consumer reactions to Trump’s Break 50 appearance",
-     "views": 3,
-     "display": "3"
-    },
-    {
      "path": "/publication/SMR_costream",
      "title": "Watching sports on Twitch? A study of factors influencing continuance intentions to watch Thursday Night Football co-streaming",
+     "views": 4,
+     "display": "4"
+    },
+    {
+     "path": "/publication/JRCS_Trump",
+     "title": "Sports, politics, and social media: A human-AI collaborative analysis of consumer reactions to Trump’s Break 50 appearance",
      "views": 3,
      "display": "3"
     },
