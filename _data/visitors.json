@@ -3,16 +3,16 @@
   {
    "code": "US",
    "name": "United States",
-   "visits": 115,
+   "visits": 116,
    "bar": 100.0,
-   "display": "115",
+   "display": "116",
    "level": 5
   },
   {
    "code": "CN",
    "name": "China",
    "visits": 7,
-   "bar": 6.1,
+   "bar": 6.0,
    "display": "7",
    "level": 3
   },
@@ -28,7 +28,7 @@
    "code": "AU",
    "name": "Australia",
    "visits": 4,
-   "bar": 3.5,
+   "bar": 3.4,
    "display": "4",
    "level": 2
   },
@@ -36,7 +36,7 @@
    "code": "JP",
    "name": "Japan",
    "visits": 4,
-   "bar": 3.5,
+   "bar": 3.4,
    "display": "4",
    "level": 2
   },
@@ -207,9 +207,9 @@
   {
    "path": "/",
    "title": "Home",
-   "views": 382,
+   "views": 383,
    "children": [],
-   "display": "382"
+   "display": "383"
   },
   {
    "path": "/cv/",
