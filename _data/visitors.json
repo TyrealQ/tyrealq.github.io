@@ -19,9 +19,9 @@
   {
    "code": "KR",
    "name": "South Korea",
-   "visits": 5,
-   "bar": 4.3,
-   "display": "5",
+   "visits": 6,
+   "bar": 5.2,
+   "display": "6",
    "level": 2
   },
   {
@@ -207,9 +207,9 @@
   {
    "path": "/",
    "title": "Home",
-   "views": 383,
+   "views": 384,
    "children": [],
-   "display": "383"
+   "display": "384"
   },
   {
    "path": "/cv/",
@@ -226,8 +226,8 @@
     {
      "path": "/publication/JSM_TS",
      "title": "Romantic relationships, athlete branding, and social media dynamics: Examining the NFL’s Instagram posts and fan responses to Taylor Swift content",
-     "views": 12,
-     "display": "12"
+     "views": 13,
+     "display": "13"
     },
     {
      "path": "/publication/ESMQ_esports",
@@ -300,8 +300,8 @@
     {
      "path": "/talks/Interactive_SMQ_Cited_Works",
      "title": "Interactive Visualization: The Intellectual Sources Beyond Sport Marketing Quarterly, 1999 to 2026",
-     "views": 7,
-     "display": "7"
+     "views": 8,
+     "display": "8"
     },
     {
      "path": "/talks/Podcast_HICSS58",
