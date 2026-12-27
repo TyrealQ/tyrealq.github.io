@@ -3,16 +3,16 @@
   {
    "code": "US",
    "name": "United States",
-   "visits": 117,
+   "visits": 118,
    "bar": 100.0,
-   "display": "117",
+   "display": "118",
    "level": 5
   },
   {
    "code": "CN",
    "name": "China",
    "visits": 7,
-   "bar": 6.0,
+   "bar": 5.9,
    "display": "7",
    "level": 3
   },
@@ -44,7 +44,7 @@
    "code": "GB",
    "name": "United Kingdom",
    "visits": 3,
-   "bar": 2.6,
+   "bar": 2.5,
    "display": "3",
    "level": 2
   },
@@ -52,7 +52,7 @@
    "code": "IN",
    "name": "India",
    "visits": 3,
-   "bar": 2.6,
+   "bar": 2.5,
    "display": "3",
    "level": 2
   },
@@ -86,7 +86,7 @@
    "code": "CA",
    "name": "Canada",
    "visits": 1,
-   "bar": 0.9,
+   "bar": 0.8,
    "display": "1",
    "level": 1
   },
@@ -94,7 +94,7 @@
    "code": "DE",
    "name": "Germany",
    "visits": 1,
-   "bar": 0.9,
+   "bar": 0.8,
    "display": "1",
    "level": 1
   },
@@ -102,7 +102,7 @@
    "code": "EC",
    "name": "Ecuador",
    "visits": 1,
-   "bar": 0.9,
+   "bar": 0.8,
    "display": "1",
    "level": 1
   },
@@ -110,7 +110,7 @@
    "code": "FR",
    "name": "France",
    "visits": 1,
-   "bar": 0.9,
+   "bar": 0.8,
    "display": "1",
    "level": 1
   },
@@ -120,7 +120,7 @@
    "visits": 1,
    "x": 811.6,
    "y": 161.8,
-   "bar": 0.9,
+   "bar": 0.8,
    "display": "1",
    "level": 1
   },
@@ -128,7 +128,7 @@
    "code": "NZ",
    "name": "New Zealand",
    "visits": 1,
-   "bar": 0.9,
+   "bar": 0.8,
    "display": "1",
    "level": 1
   }
@@ -207,21 +207,21 @@
   {
    "path": "/",
    "title": "Home",
-   "views": 389,
+   "views": 395,
    "children": [],
-   "display": "389"
+   "display": "395"
   },
   {
    "path": "/cv/",
    "title": "Curriculum Vitae",
-   "views": 71,
+   "views": 73,
    "children": [],
-   "display": "71"
+   "display": "73"
   },
   {
    "path": "/publications/",
    "title": "Research Highlights",
-   "views": 61,
+   "views": 63,
    "children": [
     {
      "path": "/publication/JSM_TS",
@@ -232,8 +232,8 @@
     {
      "path": "/publication/ESMQ_esports",
      "title": "It is in the game: Dimensions of esports online spectator motivation and development of a scale",
-     "views": 11,
-     "display": "11"
+     "views": 12,
+     "display": "12"
     },
     {
      "path": "/publication/Smithsonian",
@@ -272,7 +272,7 @@
      "display": "3"
     }
    ],
-   "display": "61"
+   "display": "63"
   },
   {
    "path": "/talks/",
