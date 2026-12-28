@@ -3,9 +3,9 @@
   {
    "code": "US",
    "name": "United States",
-   "visits": 118,
+   "visits": 119,
    "bar": 100.0,
-   "display": "118",
+   "display": "119",
    "level": 5
   },
   {
@@ -20,7 +20,7 @@
    "code": "KR",
    "name": "South Korea",
    "visits": 6,
-   "bar": 5.1,
+   "bar": 5.0,
    "display": "6",
    "level": 2
   },
@@ -137,11 +137,11 @@
   {
    "name": "Bloomington",
    "country": "US",
-   "visits": 21,
+   "visits": 22,
    "x": 281.8,
    "y": 102.7,
    "bar": 100.0,
-   "display": "21",
+   "display": "22",
    "r": 9.0
   },
   {
@@ -150,9 +150,9 @@
    "visits": 19,
    "x": 283.5,
    "y": 100.7,
-   "bar": 90.5,
+   "bar": 86.4,
    "display": "19",
-   "r": 8.7
+   "r": 8.5
   },
   {
    "name": "Baltimore",
@@ -160,15 +160,15 @@
    "visits": 7,
    "x": 306.9,
    "y": 102.2,
-   "bar": 33.3,
+   "bar": 31.8,
    "display": "7",
-   "r": 6.0
+   "r": 5.9
   },
   {
    "name": "Ashburn",
    "country": "US",
    "visits": 3,
-   "bar": 14.3,
+   "bar": 13.6,
    "display": "3",
    "r": 4.6
   },
@@ -178,7 +178,7 @@
    "visits": 3,
    "x": 189.3,
    "y": 108.9,
-   "bar": 14.3,
+   "bar": 13.6,
    "display": "3",
    "r": 4.6
   },
@@ -188,7 +188,7 @@
    "visits": 3,
    "x": 819.7,
    "y": 129.8,
-   "bar": 14.3,
+   "bar": 13.6,
    "display": "3",
    "r": 4.6
   },
@@ -198,18 +198,18 @@
    "visits": 2,
    "x": 247.0,
    "y": 124.2,
-   "bar": 9.5,
+   "bar": 9.1,
    "display": "2",
-   "r": 4.2
+   "r": 4.1
   }
  ],
  "pages": [
   {
    "path": "/",
    "title": "Home",
-   "views": 395,
+   "views": 405,
    "children": [],
-   "display": "395"
+   "display": "405"
   },
   {
    "path": "/cv/",
@@ -236,16 +236,16 @@
      "display": "12"
     },
     {
-     "path": "/publication/Smithsonian",
-     "title": "Technology, authenticity, and fans’ sentiment: A case study of the automated ball-strike system",
+     "path": "/publication/CS_Olympics",
+     "title": "Tweets, triumphs, and tensions: A machine learning approach to decoding multi-tier thematic framing of the 2022 Beijing Winter Olympics on social media",
      "views": 7,
      "display": "7"
     },
     {
-     "path": "/publication/CS_Olympics",
-     "title": "Tweets, triumphs, and tensions: A machine learning approach to decoding multi-tier thematic framing of the 2022 Beijing Winter Olympics on social media",
-     "views": 6,
-     "display": "6"
+     "path": "/publication/Smithsonian",
+     "title": "Technology, authenticity, and fans’ sentiment: A case study of the automated ball-strike system",
+     "views": 7,
+     "display": "7"
     },
     {
      "path": "/publication/HICSS58",
@@ -254,20 +254,20 @@
      "display": "6"
     },
     {
+     "path": "/publication/JRCS_Trump",
+     "title": "Sports, politics, and social media: A human-AI collaborative analysis of consumer reactions to Trump’s Break 50 appearance",
+     "views": 4,
+     "display": "4"
+    },
+    {
      "path": "/publication/SMR_costream",
      "title": "Watching sports on Twitch? A study of factors influencing continuance intentions to watch Thursday Night Football co-streaming",
      "views": 4,
      "display": "4"
     },
     {
-     "path": "/publication/JRCS_Trump",
-     "title": "Sports, politics, and social media: A human-AI collaborative analysis of consumer reactions to Trump’s Break 50 appearance",
-     "views": 3,
-     "display": "3"
-    },
-    {
-     "path": "/publication/SMR_experience",
-     "title": "Experience is all you need: A large language model application of fine-tuned GPT-3.5 and RoBERTa for aspect-based sentiment analysis of college football stadium reviews",
+     "path": "/publication/B50",
+     "title": "Make Golf Great Again? Analyzing Social Media Reactions to Trump’s Appearance in Bryson DeChambeau’s “Break 50” YouTube Series",
      "views": 3,
      "display": "3"
     }
