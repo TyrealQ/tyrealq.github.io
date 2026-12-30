@@ -207,9 +207,9 @@
   {
    "path": "/",
    "title": "Home",
-   "views": 421,
+   "views": 427,
    "children": [],
-   "display": "421"
+   "display": "427"
   },
   {
    "path": "/cv/",
@@ -221,7 +221,7 @@
   {
    "path": "/publications/",
    "title": "Research Highlights",
-   "views": 66,
+   "views": 67,
    "children": [
     {
      "path": "/publication/JSM_TS",
@@ -266,18 +266,18 @@
      "display": "4"
     },
     {
-     "path": "/publication/B50",
-     "title": "Make Golf Great Again? Analyzing Social Media Reactions to Trump’s Appearance in Bryson DeChambeau’s “Break 50” YouTube Series",
-     "views": 3,
-     "display": "3"
+     "path": "/publication/SMR_experience",
+     "title": "Experience is all you need: A large language model application of fine-tuned GPT-3.5 and RoBERTa for aspect-based sentiment analysis of college football stadium reviews",
+     "views": 4,
+     "display": "4"
     }
    ],
-   "display": "66"
+   "display": "67"
   },
   {
    "path": "/talks/",
    "title": "Featured Talks",
-   "views": 55,
+   "views": 56,
    "children": [
     {
      "path": "/talks/MMAB_SMA",
@@ -286,16 +286,16 @@
      "display": "105"
     },
     {
-     "path": "/talks/JerseyHoodie",
-     "title": "The Jersey and the Hoodie: How NBA and WNBA Athletes Build Their Brands on Instagram",
+     "path": "/talks/Interactive_SMQ_Timeline",
+     "title": "Interactive Visualization: The Intellectual Lineage Within Sport Marketing Quarterly, 1999 to 2026",
      "views": 10,
      "display": "10"
     },
     {
-     "path": "/talks/Interactive_SMQ_Timeline",
-     "title": "Interactive Visualization: The Intellectual Lineage Within Sport Marketing Quarterly, 1999 to 2026",
-     "views": 9,
-     "display": "9"
+     "path": "/talks/JerseyHoodie",
+     "title": "The Jersey and the Hoodie: How NBA and WNBA Athletes Build Their Brands on Instagram",
+     "views": 10,
+     "display": "10"
     },
     {
      "path": "/talks/Interactive_SMQ_Cited_Works",
@@ -328,7 +328,7 @@
      "display": "2"
     }
    ],
-   "display": "55"
+   "display": "56"
   },
   {
    "path": "/portfolio/",
