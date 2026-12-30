@@ -3,9 +3,9 @@
   {
    "code": "US",
    "name": "United States",
-   "visits": 122,
+   "visits": 123,
    "bar": 100.0,
-   "display": "122",
+   "display": "123",
    "level": 5
   },
   {
@@ -44,7 +44,7 @@
    "code": "GB",
    "name": "United Kingdom",
    "visits": 3,
-   "bar": 2.5,
+   "bar": 2.4,
    "display": "3",
    "level": 2
   },
@@ -52,7 +52,7 @@
    "code": "IN",
    "name": "India",
    "visits": 3,
-   "bar": 2.5,
+   "bar": 2.4,
    "display": "3",
    "level": 2
   },
@@ -207,9 +207,9 @@
   {
    "path": "/",
    "title": "Home",
-   "views": 427,
+   "views": 434,
    "children": [],
-   "display": "427"
+   "display": "434"
   },
   {
    "path": "/cv/",
