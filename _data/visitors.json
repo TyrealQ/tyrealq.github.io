@@ -207,9 +207,9 @@
   {
    "path": "/",
    "title": "Home",
-   "views": 434,
+   "views": 440,
    "children": [],
-   "display": "434"
+   "display": "440"
   },
   {
    "path": "/cv/",
@@ -221,7 +221,7 @@
   {
    "path": "/publications/",
    "title": "Research Highlights",
-   "views": 67,
+   "views": 68,
    "children": [
     {
      "path": "/publication/JSM_TS",
@@ -272,7 +272,7 @@
      "display": "4"
     }
    ],
-   "display": "67"
+   "display": "68"
   },
   {
    "path": "/talks/",
